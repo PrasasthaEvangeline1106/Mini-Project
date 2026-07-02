@@ -1,0 +1,1125 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Special+Elite&display=swap');
+
+/* --- Theme Definitions --- */
+
+:root {
+    /* Transitions */
+    --transition-speed: 0.3s;
+    --transition-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* 1. Pink Fantasy */
+.theme-pink-fantasy {
+    --bg-primary: #FFE4E1; /* Misty Rose */
+    --bg-secondary: #FFF0F5; /* Lavender Blush */
+    --bg-card: #FFFFFF;
+    --bg-input: #FFF9FA;
+    --text-primary: #4A0E17; /* Deep Rose Maroon */
+    --text-secondary: #C71585; /* Medium Violet Red */
+    --accent-color: #FF69B4; /* Hot Pink */
+    --accent-hover: #FF1493; /* Deep Pink */
+    --accent-gradient: linear-gradient(135deg, #FF69B4, #FF1493);
+    --accent-gradient-light: linear-gradient(135deg, #FFF0F5, #FFE4E1);
+    --border-color: #FFB6C1;
+    --shadow-color: rgba(255, 105, 180, 0.2);
+    --shadow-style: 0 10px 25px var(--shadow-color);
+    --font-family: 'Outfit', sans-serif;
+    --border-radius: 24px;
+    --border-radius-sm: 12px;
+    --button-shadow: 0 4px 15px rgba(255, 20, 147, 0.3);
+    --card-style: border: 2px solid var(--border-color);
+    --glass-blur: blur(0px);
+}
+
+/* 2. Elegant Paradise */
+.theme-elegant-paradise {
+    --bg-primary: #FAF9F6; /* Alabaster/Off-white */
+    --bg-secondary: #FFFFFF;
+    --bg-card: #FFFFFF;
+    --bg-input: #FCFAF5;
+    --text-primary: #1A1A1A; /* Charcoal Black */
+    --text-secondary: #6E5A35; /* Gold-tinted Brown */
+    --accent-color: #D4AF37; /* Metallic Gold */
+    --accent-hover: #AA7C11;
+    --accent-gradient: linear-gradient(135deg, #D4AF37, #AA7C11);
+    --accent-gradient-light: linear-gradient(135deg, #FAF6EE, #F5EEDB);
+    --border-color: #E5D5B5;
+    --shadow-color: rgba(212, 175, 55, 0.15);
+    --shadow-style: 0 8px 30px var(--shadow-color);
+    --font-family: 'Playfair Display', 'Outfit', serif;
+    --border-radius: 4px;
+    --border-radius-sm: 2px;
+    --button-shadow: 0 4px 12px rgba(212, 175, 55, 0.25);
+    --card-style: border: 1px solid var(--border-color);
+    --glass-blur: blur(0px);
+}
+
+/* 3. Rock Metal */
+.theme-rock-metal {
+    --bg-primary: #0D0D0D; /* Pitch Black */
+    --bg-secondary: #161616; /* Slate Black */
+    --bg-card: #121212;
+    --bg-input: #1A1A1A;
+    --text-primary: #E0E0E0; /* Silver White */
+    --text-secondary: #8A8A8A; /* Muted Metal */
+    --accent-color: #FF3E3E; /* Electric Red */
+    --accent-hover: #C91A1A;
+    --accent-gradient: linear-gradient(135deg, #FF3E3E, #8B0000);
+    --accent-gradient-light: linear-gradient(135deg, #2A1212, #161616);
+    --border-color: #3A3A3A;
+    --shadow-color: rgba(255, 62, 62, 0.35);
+    --shadow-style: 0 0 15px var(--shadow-color);
+    --font-family: 'Special Elite', monospace;
+    --border-radius: 0px;
+    --border-radius-sm: 0px;
+    --button-shadow: 0 2px 10px rgba(255, 62, 62, 0.4);
+    --card-style: border: 2px solid var(--border-color);
+    --glass-blur: blur(0px);
+}
+
+/* 4. Vintage Letter */
+.theme-vintage-letter {
+    --bg-primary: #F4EBD0; /* Old Parchment */
+    --bg-secondary: #E6D5B8; /* Warm Paper */
+    --bg-card: #E6D5B8;
+    --bg-input: #DFCFB0;
+    --text-primary: #2E1A11; /* Dark Espresso */
+    --text-secondary: #5C3D2E; /* Sepia Brown */
+    --accent-color: #8B4513; /* Saddle Brown */
+    --accent-hover: #5C3D2E;
+    --accent-gradient: linear-gradient(135deg, #8B4513, #5C3D2E);
+    --accent-gradient-light: linear-gradient(135deg, #ECE2CD, #E6D5B8);
+    --border-color: #C4A484; /* Light Brown */
+    --shadow-color: rgba(92, 61, 46, 0.15);
+    --shadow-style: 4px 4px 0px var(--border-color);
+    --font-family: 'Courier Prime', 'Special Elite', monospace;
+    --border-radius: 8px;
+    --border-radius-sm: 4px;
+    --button-shadow: 2px 2px 0px var(--text-primary);
+    --card-style: border: 1px solid var(--border-color);
+    --glass-blur: blur(0px);
+}
+
+/* 5. Sky High */
+.theme-sky-high {
+    --bg-primary: #F0F9FF; /* Light Ocean Sky */
+    --bg-secondary: rgba(255, 255, 255, 0.65);
+    --bg-card: rgba(255, 255, 255, 0.75);
+    --bg-input: rgba(255, 255, 255, 0.9);
+    --text-primary: #0C4A6E; /* Deep Sky Blue */
+    --text-secondary: #0369A1; /* Muted Sky Blue */
+    --accent-color: #0284C7;
+    --accent-hover: #0369A1;
+    --accent-gradient: linear-gradient(135deg, #38BDF8, #0284C7);
+    --accent-gradient-light: linear-gradient(135deg, #E0F2FE, #BAE6FD);
+    --border-color: rgba(255, 255, 255, 0.6);
+    --shadow-color: rgba(14, 165, 233, 0.12);
+    --shadow-style: 0 10px 30px var(--shadow-color);
+    --font-family: 'Outfit', sans-serif;
+    --border-radius: 30px;
+    --border-radius-sm: 15px;
+    --button-shadow: 0 8px 20px rgba(2, 132, 199, 0.2);
+    --card-style: border: 1px solid var(--border-color);
+    --glass-blur: blur(12px);
+}
+
+/* 6. Cherry Red */
+.theme-cherry-red {
+    --bg-primary: #FFF5F5; /* Soft Rose Tint */
+    --bg-secondary: #FFF0F0;
+    --bg-card: #FFFFFF;
+    --bg-input: #FFF8F8;
+    --text-primary: #400010; /* Dark Maroon Cherry */
+    --text-secondary: #800020; /* Burgundy Accent */
+    --accent-color: #800020;
+    --accent-hover: #5A0016;
+    --accent-gradient: linear-gradient(135deg, #800020, #B22222);
+    --accent-gradient-light: linear-gradient(135deg, #FFF0F0, #FFF5F5);
+    --border-color: #E5C5C8;
+    --shadow-color: rgba(128, 0, 32, 0.12);
+    --shadow-style: 0 8px 20px var(--shadow-color);
+    --font-family: 'Playfair Display', serif;
+    --border-radius: 12px;
+    --border-radius-sm: 6px;
+    --button-shadow: 0 4px 12px rgba(128, 0, 32, 0.25);
+    --card-style: border: 1px solid var(--border-color);
+    --glass-blur: blur(0px);
+}
+
+/* 7. Cool Neutral */
+.theme-cool-neutral {
+    --bg-primary: #F3F4F6; /* Cool Neutral Grey */
+    --bg-secondary: #FFFFFF;
+    --bg-card: #FFFFFF;
+    --bg-input: #F9FAFB;
+    --text-primary: #111827; /* Near Black */
+    --text-secondary: #4B5563; /* Medium Grey */
+    --accent-color: #1F2937; /* Dark Grey Charcoal */
+    --accent-hover: #111827;
+    --accent-gradient: linear-gradient(135deg, #4B5563, #111827);
+    --accent-gradient-light: linear-gradient(135deg, #F3F4F6, #E5E7EB);
+    --border-color: #E5E7EB;
+    --shadow-color: rgba(0, 0, 0, 0.05);
+    --shadow-style: 0 8px 16px var(--shadow-color), 0 2px 4px rgba(0,0,0,0.02);
+    --font-family: 'Inter', sans-serif;
+    --border-radius: 14px;
+    --border-radius-sm: 8px;
+    --button-shadow: 0 4px 10px rgba(31, 41, 55, 0.15);
+    --card-style: border: 1px solid var(--border-color);
+    --glass-blur: blur(0px);
+}
+
+/* --- Base & Reset Rules --- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: background-color var(--transition-speed), 
+                border-color var(--transition-speed), 
+                color var(--transition-speed), 
+                box-shadow var(--transition-speed), 
+                border-radius var(--transition-speed);
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-family);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    /* Custom style for vintage-letter theme */
+    background-image: none; 
+}
+
+/* Add custom aesthetic backgrounds for specific themes */
+body.theme-sky-high {
+    background-image: radial-gradient(circle at 10% 20%, rgba(217, 245, 255, 0.8) 0%, rgba(255, 255, 255, 0) 90%),
+                      radial-gradient(circle at 90% 80%, rgba(186, 230, 253, 0.6) 0%, rgba(255, 255, 255, 0) 90%);
+    background-attachment: fixed;
+}
+body.theme-vintage-letter {
+    background-image: radial-gradient(circle, rgba(230, 213, 184, 0.1) 0%, rgba(0,0,0,0.05) 100%);
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+a:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+input, textarea, select {
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--text-primary);
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm);
+    padding: 0.75rem 1rem;
+    outline: none;
+}
+input:focus, textarea:focus, select:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 2px var(--shadow-color);
+}
+
+/* --- Layout Elements --- */
+
+#app-container {
+    width: 100%;
+    max-width: 480px;
+    height: 100vh;
+    max-height: 850px;
+    background-color: var(--bg-secondary);
+    backdrop-filter: var(--glass-blur);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-style);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+    var(--card-style);
+}
+
+/* Custom layout tweak for rock-metal - make it look boxy and distressed */
+.theme-rock-metal #app-container {
+    border: 4px solid var(--text-primary);
+    box-shadow: 5px 5px 0px var(--accent-color);
+}
+
+.theme-vintage-letter #app-container {
+    border: 2px solid var(--accent-color);
+    box-shadow: 8px 8px 0px var(--accent-color);
+}
+
+/* --- Auth Wrapper --- */
+.auth-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2.5rem;
+    overflow-y: auto;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.auth-header h1 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.auth-header p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.btn-primary {
+    background: var(--accent-gradient);
+    color: #FFFFFF;
+    font-weight: 700;
+    padding: 1rem;
+    border-radius: var(--border-radius-sm);
+    box-shadow: var(--button-shadow);
+    text-align: center;
+    font-size: 1rem;
+    transition: transform 0.2s var(--transition-bounce), filter 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.theme-rock-metal .btn-primary {
+    color: #000;
+    background: var(--accent-color);
+    font-weight: 900;
+}
+
+.btn-primary:hover {
+    filter: brightness(1.1);
+}
+
+.btn-primary:active {
+    transform: scale(0.97);
+}
+
+.auth-toggle {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.auth-toggle span {
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--accent-color);
+}
+.auth-toggle span:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+}
+
+.auth-error {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: #EF4444;
+    padding: 0.75rem;
+    border-radius: var(--border-radius-sm);
+    font-size: 0.85rem;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    display: none;
+    text-align: center;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+/* --- App Shell (Main Application Views) --- */
+.app-shell {
+    display: none; /* Controlled by JS */
+    flex-direction: column;
+    height: 100%;
+}
+
+.app-header {
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-card);
+}
+
+.app-header h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.app-content {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Bottom Navigation Bar */
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--bg-card);
+    border-top: 1px solid var(--border-color);
+    padding: 0.75rem 0.5rem;
+    position: relative;
+    z-index: 10;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    flex: 1;
+    padding: 0.5rem 0;
+    border-radius: var(--border-radius-sm);
+    transition: color 0.2s, background-color 0.2s, transform 0.2s;
+}
+
+.nav-item i {
+    font-size: 1.4rem;
+}
+
+.nav-item.active {
+    color: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+.theme-rock-metal .nav-item.active {
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+    background: rgba(255, 62, 62, 0.1);
+}
+
+/* --- TAB 1: Tasks --- */
+.tasks-tab {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* Category Filters at Top */
+.filter-bar {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.filter-btn {
+    flex: 1;
+    padding: 0.6rem;
+    border-radius: var(--border-radius-sm);
+    font-weight: 600;
+    font-size: 0.85rem;
+    background-color: var(--bg-primary);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.filter-btn.active {
+    background: var(--accent-gradient);
+    color: #FFFFFF;
+    border-color: transparent;
+    box-shadow: var(--button-shadow);
+}
+
+.theme-rock-metal .filter-btn.active {
+    color: #000;
+    background: var(--accent-color);
+    box-shadow: none;
+    border: 1px solid var(--accent-color);
+}
+
+/* Tasks Lists */
+.task-list-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    overflow-y: auto;
+}
+
+.no-tasks {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    color: var(--text-secondary);
+    text-align: center;
+    gap: 1rem;
+    opacity: 0.7;
+    padding: 2rem;
+}
+
+.no-tasks i {
+    font-size: 3rem;
+}
+
+/* Task Item Card */
+.task-item {
+    background-color: var(--bg-card);
+    border-radius: var(--border-radius-sm);
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    border: 1px solid var(--border-color);
+    animation: slideIn 0.3s var(--transition-bounce) both;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.task-checkbox-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex: 1;
+}
+
+/* Custom Checkbox */
+.task-checkbox {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.theme-rock-metal .task-checkbox {
+    border-radius: 0px;
+}
+
+.task-checkbox.checked {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.task-checkbox.checked::after {
+    content: '✓';
+    color: #FFFFFF;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+.theme-rock-metal .task-checkbox.checked::after {
+    color: #000;
+}
+
+.task-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.task-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    word-break: break-word;
+    color: var(--text-primary);
+}
+
+.task-checkbox.checked + .task-details .task-title {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.task-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.task-category-tag {
+    padding: 0.15rem 0.4rem;
+    border-radius: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.65rem;
+}
+.task-category-tag.personal {
+    background-color: rgba(59, 130, 246, 0.1);
+    color: #3B82F6;
+}
+.task-category-tag.work {
+    background-color: rgba(16, 185, 129, 0.1);
+    color: #10B981;
+}
+.task-category-tag.other {
+    background-color: rgba(245, 158, 11, 0.1);
+    color: #F59E0B;
+}
+
+.btn-delete-task {
+    color: var(--text-secondary);
+    background: transparent;
+    padding: 0.25rem;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.1rem;
+}
+.btn-delete-task:hover {
+    color: #EF4444;
+    background-color: rgba(239, 68, 68, 0.05);
+}
+
+/* Floating Action Button (FAB) for Add Task */
+.fab-add {
+    position: absolute;
+    bottom: 5.5rem;
+    right: 1.5rem;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--accent-gradient);
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 15px var(--shadow-color);
+    font-size: 1.8rem;
+    z-index: 100;
+    transition: transform 0.2s var(--transition-bounce);
+}
+
+.theme-rock-metal .fab-add {
+    border-radius: 0px;
+    color: #000;
+    background: var(--accent-color);
+    border: 2px solid var(--text-primary);
+}
+
+.fab-add:hover {
+    transform: scale(1.08) rotate(90deg);
+}
+
+/* Add Task Dialog/Modal Overlay */
+.modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: none;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 200;
+    backdrop-filter: blur(2px);
+}
+
+.modal-content {
+    width: 100%;
+    background-color: var(--bg-secondary);
+    border-top-left-radius: var(--border-radius);
+    border-top-right-radius: var(--border-radius);
+    padding: 2rem;
+    box-shadow: 0 -10px 25px rgba(0,0,0,0.1);
+    animation: slideUp 0.3s var(--transition-bounce) both;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    border-top: 2px solid var(--border-color);
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.btn-close-modal {
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: 1.5rem;
+}
+
+.category-select-wrapper {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.category-option {
+    flex: 1;
+    padding: 0.6rem;
+    text-align: center;
+    border-radius: var(--border-radius-sm);
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+}
+
+.category-option.selected[data-category="Personal"] {
+    background-color: rgba(59, 130, 246, 0.15);
+    color: #3B82F6;
+    border-color: #3B82F6;
+}
+
+.category-option.selected[data-category="Work"] {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: #10B981;
+    border-color: #10B981;
+}
+
+.category-option.selected[data-category="Other"] {
+    background-color: rgba(245, 158, 11, 0.15);
+    color: #F59E0B;
+    border-color: #F59E0B;
+}
+
+/* --- TAB 2: Dashboard --- */
+.dashboard-tab {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.dashboard-card {
+    background-color: var(--bg-card);
+    border-radius: var(--border-radius-sm);
+    padding: 1.25rem;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.01);
+}
+
+.dashboard-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--accent-color);
+}
+
+/* Sub-sections of Dashboard */
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+}
+
+.metric-box {
+    background-color: var(--bg-primary);
+    padding: 1rem;
+    border-radius: var(--border-radius-sm);
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+
+.metric-value {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.metric-label {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Themes Layout */
+.themes-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+}
+
+.theme-btn {
+    padding: 0.75rem;
+    border-radius: var(--border-radius-sm);
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    justify-content: flex-start;
+}
+
+.theme-btn.active {
+    border-color: var(--accent-color);
+    color: var(--text-primary);
+    font-weight: 800;
+    background-color: var(--bg-secondary);
+}
+
+.theme-indicator {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 1px solid rgba(0,0,0,0.1);
+    flex-shrink: 0;
+}
+
+.theme-indicator.pink-fantasy { background-color: #FF69B4; }
+.theme-indicator.elegant-paradise { background-color: #D4AF37; }
+.theme-indicator.rock-metal { background-color: #FF3E3E; }
+.theme-indicator.vintage-letter { background-color: #8B4513; }
+.theme-indicator.sky-high { background-color: #0284C7; }
+.theme-indicator.cherry-red { background-color: #800020; }
+.theme-indicator.cool-neutral { background-color: #4B5563; }
+
+/* Settings Layout */
+.settings-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* --- TAB 3: Calendar --- */
+.calendar-tab {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    flex: 1;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.calendar-header h3 {
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+.calendar-nav-btn {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.calendar-nav-btn:hover {
+    background: var(--accent-color);
+    color: #FFFFFF;
+}
+.theme-rock-metal .calendar-nav-btn {
+    border-radius: 0;
+}
+.theme-rock-metal .calendar-nav-btn:hover {
+    color: #000;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    background-color: var(--bg-card);
+    padding: 0.75rem;
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--border-color);
+}
+
+.calendar-day-name {
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    padding-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.calendar-cell {
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    position: relative;
+}
+.calendar-cell:hover:not(.empty) {
+    background-color: var(--bg-primary);
+}
+
+.calendar-cell.today {
+    border: 1.5px solid var(--accent-color);
+    color: var(--accent-color);
+    font-weight: 800;
+}
+
+.calendar-cell.selected {
+    background: var(--accent-gradient) !important;
+    color: #FFFFFF !important;
+}
+.theme-rock-metal .calendar-cell.selected {
+    color: #000 !important;
+    background: var(--accent-color) !important;
+}
+
+.calendar-cell.empty {
+    cursor: default;
+}
+
+/* Dots underneath calendar day numbers */
+.calendar-task-dots {
+    display: flex;
+    gap: 2px;
+    margin-top: 2px;
+    height: 4px;
+}
+
+.task-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+}
+.theme-rock-metal .task-dot {
+    border-radius: 0;
+}
+
+.task-dot.personal { background-color: #3B82F6; }
+.task-dot.work { background-color: #10B981; }
+.task-dot.other { background-color: #F59E0B; }
+
+/* Day Tasks Viewer Panel */
+.calendar-day-tasks {
+    flex: 1;
+    background-color: var(--bg-card);
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--border-color);
+    padding: 1rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.calendar-day-tasks h4 {
+    font-size: 0.9rem;
+    font-weight: 700;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.25rem;
+}
+
+/* --- TAB 4: Profile --- */
+.profile-tab {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.profile-card {
+    background-color: var(--bg-card);
+    border-radius: var(--border-radius-sm);
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--accent-gradient);
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: 800;
+    box-shadow: var(--button-shadow);
+}
+
+.theme-rock-metal .profile-avatar {
+    border-radius: 0;
+    color: #000;
+    background: var(--accent-color);
+    border: 2px solid var(--text-primary);
+}
+
+.profile-name {
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+
+.profile-email {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin-top: -0.5rem;
+}
+
+.profile-bio {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    background-color: var(--bg-primary);
+    padding: 0.75rem;
+    border-radius: var(--border-radius-sm);
+    width: 100%;
+    word-break: break-word;
+    border: 1px solid var(--border-color);
+    font-style: italic;
+}
+
+.profile-details-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: left;
+}
+
+.profile-detail-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+.profile-detail-label {
+    font-weight: 700;
+    color: var(--text-secondary);
+}
+
+.profile-detail-val {
+    font-weight: 600;
+}
+
+.btn-logout {
+    margin-top: 1rem;
+    background-color: transparent;
+    color: #EF4444;
+    border: 1.5px solid #EF4444;
+    padding: 0.75rem;
+    width: 100%;
+    border-radius: var(--border-radius-sm);
+    font-weight: 700;
+    text-align: center;
+}
+.btn-logout:hover {
+    background-color: #EF4444;
+    color: #FFFFFF;
+}
+
+/* Material Symbols Integration Support classes */
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-smoothing: antialiased;
+}
